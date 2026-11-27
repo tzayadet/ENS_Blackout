@@ -1,21 +1,10 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/GRC-ENS_BLACKOUT-101010?style=for-the-badge&labelColor=050805&color=00FF41" alt="ENS Blackout"/>
-  <img src="https://img.shields.io/badge/WEB_APP-HTML_CSS_JS-101010?style=for-the-badge&logo=javascript&logoColor=00FF41" alt="HTML CSS JavaScript"/>
-</p>
+<p align="center"><img src="https://raw.githubusercontent.com/tzayadet/CTF/main/docs/assets/ctf-arena.png?v=embroidered" alt="Bandera y radar de CTF Arena" width="100%"></p>
 
-# ENS BLACKOUT
+# ENS Blackout
 
-<p align="center">
-  <a href="https://tzayadet.github.io/ENS_Blackout/"><strong>LIVE DEMO ↗</strong></a> ·
-  <a href="https://github.com/tzayadet/ENS_Blackout"><strong>SOURCE CODE</strong></a>
-</p>
+Preparé un simulador de auditoría para practicar la revisión de controles, la evaluación de riesgos y la redacción de hallazgos.
 
-[![Static application checks](https://github.com/tzayadet/ENS_Blackout/actions/workflows/quality.yml/badge.svg)](https://github.com/tzayadet/ENS_Blackout/actions/workflows/quality.yml) [![GitHub Pages](https://github.com/tzayadet/ENS_Blackout/actions/workflows/static.yml/badge.svg)](https://github.com/tzayadet/ENS_Blackout/actions/workflows/static.yml)
-
-Simulador interactivo de formación sobre auditoría y gestión de riesgos, inspirado en el **Esquema Nacional de Seguridad (ENS), Real Decreto 311/2022**, MAGERIT v3 y marcos relacionados.
-
-**Demo:** https://tzayadet.github.io/ENS_Blackout/  
-**Código:** https://github.com/tzayadet/ENS_Blackout
+[Ver el simulador](https://tzayadet.github.io/ENS_Blackout/) · [CTF Arena](https://tzayadet.github.io/CTF/)
 
 ## Qué incluye
 
